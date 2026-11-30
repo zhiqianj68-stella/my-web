@@ -167,7 +167,7 @@ function App() {
         <nav className={menuOpen ? 'main-nav is-open' : 'main-nav'} aria-label={t.navigation.label}>
           <a href="#about" onClick={() => setMenuOpen(false)}>{t.navigation.about}</a>
           <a href="#projects" onClick={() => setMenuOpen(false)}>{t.navigation.projects}</a>
-          <a href="mailto:hello@example.com" onClick={() => setMenuOpen(false)}>{t.navigation.contact}</a>
+          <a href="mailto:1958278841@qq.com" onClick={() => setMenuOpen(false)}>{t.navigation.contact}</a>
         </nav>
         <button className="menu-toggle" type="button" aria-label={t.navigation.toggleMenu} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button>
       </header>
